@@ -16,7 +16,6 @@ A complete Machine Learning workflow analyzing the famous Titanic dataset to pre
 Comparison of linear and tree-based algorithms:
 * **Logistic Regression** (Baseline)
 * **Decision Trees** (Interpretable non-linear model)
-* **Random Forest** (Ensemble method for improved robustness)
 
 ### 3. Evaluation
 Models were evaluated using comprehensive metrics:
@@ -25,9 +24,10 @@ Models were evaluated using comprehensive metrics:
 * **Matthews Correlation Coefficient (MCC)** for balanced evaluation.
 
 ## 📈 Key Conclusions
-The analysis highlighted the trade-offs between interpretability (Logistic Regression/Decision Trees) and performance (Random Forest), discussing overfitting risks in deeper trees.
+The analysis highlighted the trade-offs between interpretability (Logistic Regression/Decision Trees) and performance, discussing overfitting risks in deeper trees.
 
 ## 🛠️ Tech Stack
 * **Pandas & NumPy:** Data Manipulation
 * **Scikit-Learn:** Modeling & Metrics
+
 * **Matplotlib & Seaborn:** Visualization
